@@ -1,5 +1,6 @@
 # 🚗 SKIBIDI
-**Smart Knowledge-based Image & Database Identification Integration**
+
+A real-time Indonesian vehicle license plate recognition system using YOLOv8, EasyOCR, Flask, and SQLite.
 
 SKIBIDI adalah aplikasi berbasis Python yang mampu mendeteksi plat nomor kendaraan Indonesia secara **real-time** menggunakan webcam. Sistem memanfaatkan model **YOLOv8** untuk mendeteksi lokasi plat nomor, **EasyOCR** untuk membaca karakter pada plat, kemudian menyimpan hasil deteksi ke dalam database **SQLite** dan menampilkannya melalui antarmuka web berbasis **Flask**.
 
