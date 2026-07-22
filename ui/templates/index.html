@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKIBIDI</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+  <header>
+    <h1>SKIBIDI</h1>
+    <p>Smart Knowledge-based Image & Database Identification Integration</p>
+  </header>
+
+  <main>
+    <section class="top-container">
+
+      <div class="camera-card">
+        <h2>Live Camera</h2>
+
+        <div class="camera-placeholder">
+          <img src="{{ url_for('video') }}" alt="Live Camera">
+        </div>
+
+        <hr>
+
+      <div class="info-card">
+        <h2>Detection Information</h2>
+        <div class="info">
+          <p>
+            <strong>Plate Number :</strong>
+            <span id="plate">-</span>
+          </p>
+          <p>
+            <strong>YOLO Confidence :</strong>
+            <span id="yolo">-</span>
+          </p>
+          <p>
+            <strong>OCR Confidence :</strong>
+            <span id="ocr">-</span>
+          </p>
+          <p>
+            <strong>Status :</strong>
+            <span id="status">-</span>
+          </p>
+          <p>
+            <strong>Date :</strong>
+            <span id="date">-</span>
+          </p>
+          <p>
+            <strong>Time :</strong>
+            <span id="time">-</span>
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="history-card">
+      <h2>Vehicle Detection History</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Plate</th>
+            <th>Confidence</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="historyTable">
+          <tr>
+            <td colspan="6">
+              No Detection Data
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
